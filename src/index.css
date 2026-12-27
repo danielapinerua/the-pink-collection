@@ -1,0 +1,67 @@
+:root {
+  font-family: 'Arial', sans-serif;
+  color: #352630;
+  background-color: #fffafd;
+
+  /* Brand colors */
+  --color-primary: #d65b91;
+  --color-primary-dark: #ad386e;
+  --color-pink-light: #f9e5ee;
+  --color-pink-soft: #fceff4;
+  --color-pink-medium: #edb7cd;
+  --color-white: #ffffff;
+  --color-text: #352630;
+  --color-text-light: #8b7c84;
+  --color-border: #f0dce5;
+
+  /* Typography */
+  --font-primary: 'Arial', sans-serif;
+
+  /* Layout */
+  --container-width: 1280px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-primary);
+  color: var(--color-text);
+  background-color: var(--color-white);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+#root {
+  min-height: 100vh;
+}
