@@ -1,0 +1,181 @@
+.categories-section {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 100px 40px;
+}
+
+/* Section heading */
+
+.section-heading {
+  margin-bottom: 45px;
+  text-align: center;
+}
+
+.section-eyebrow {
+  color: var(--color-primary-dark);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.section-heading h2 {
+  margin-top: 15px;
+  color: var(--color-text);
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 45px);
+  font-weight: 400;
+}
+
+.section-heading h2 span {
+  color: var(--color-primary);
+  font-style: italic;
+}
+
+.section-heading p {
+  margin-top: 12px;
+  color: var(--color-text-light);
+  font-size: 13px;
+}
+
+/* Categories grid */
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  position: relative;
+  min-height: 280px;
+  padding: 25px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  color: var(--color-primary-dark);
+  background: linear-gradient(145deg, #fceff4, #f3c9db);
+
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-number {
+  font-family: Georgia, serif;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.category-card-content {
+  position: relative;
+  z-index: 1;
+}
+
+.category-description {
+  font-size: 10px;
+  letter-spacing: 0.5px;
+}
+
+.category-card h3 {
+  margin: 9px 0 15px;
+  font-family: Georgia, serif;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 400;
+}
+
+.category-explore {
+  display: inline-block;
+  padding-bottom: 5px;
+  border-bottom: 1px solid currentColor;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+/* Individual category colors */
+
+.category-beauty {
+  background: linear-gradient(145deg, #f8dce8, #eeb4ca);
+}
+
+.category-accessories {
+  background: linear-gradient(145deg, #fceff4, #f5d4e1);
+}
+
+.category-fragrances {
+  background: linear-gradient(145deg, #f2dce5, #e8b4c9);
+}
+
+.category-sleepwear {
+  background: linear-gradient(145deg, #fbe9ef, #edc0d3);
+}
+
+.category-brands {
+  color: #fff;
+  background: linear-gradient(145deg, #d65b91, #ad386e);
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .categories-section {
+    padding: 75px 25px;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .category-card {
+    min-height: 250px;
+  }
+}
+
+@media (max-width: 550px) {
+  .categories-section {
+    padding: 60px 18px;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .category-card {
+    min-height: 205px;
+    padding: 16px;
+  }
+
+  .category-card h3 {
+    font-size: 24px;
+  }
+
+  .category-description {
+    font-size: 9px;
+  }
+
+  .category-explore {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+}
+
+@media (max-width: 360px) {
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-card {
+    min-height: 190px;
+  }
+}
