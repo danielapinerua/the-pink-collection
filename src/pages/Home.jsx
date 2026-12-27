@@ -4,6 +4,7 @@ import Categories from '../components/Categories'
 import FeaturedProducts from '../components/FeaturedProducts'
 import FeaturedBrands from '../components/FeaturedBrands'
 import PromoBanner from '../components/PromoBanner'
+import FeaturedCollections from '../components/FeaturedCollections'
 
 function Home() {
     return (
@@ -16,8 +17,8 @@ function Home() {
                     </span>
 
                     <h1>
-                        Descubrí tu lado
-                        <span> más glamoroso</span>
+                        Discover your
+                        <span> most glamorous self</span>
                     </h1>
 
                     <p className="hero-description">
@@ -26,7 +27,7 @@ function Home() {
                     </p>
 
                     <Link to="/catalogo" className="hero-button">
-                        COMPRAR AHORA
+                        DESCUBRIR COLECCIÓN
                     </Link>
 
                     <span className="hero-caption">
@@ -35,13 +36,13 @@ function Home() {
                 </div>
 
                 <div className="hero-visual">
-                    <div className="hero-decoration">
-                        <span className="decoration-the">THE</span>
-                        <span className="decoration-pink">Pink</span>
-                        <span className="decoration-collection">
+                    <div className="hero-placeholder">
+                        <span className="placeholder-the">THE</span>
+                        <span className="placeholder-pink">PINK</span>
+                        <span className="placeholder-collection">
                             COLLECTION
                         </span>
-                        <span className="decoration-bow">🎀</span>
+                        <span className="placeholder-bow">🎀</span>
                     </div>
 
                     <span className="hero-side-text">
@@ -51,6 +52,7 @@ function Home() {
             </section>
 
             <Categories />
+            <FeaturedCollections />
             <FeaturedProducts />
             <FeaturedBrands />
             <PromoBanner />

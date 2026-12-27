@@ -11,15 +11,15 @@ function FeaturedProducts() {
     <section className="featured-section">
       <div className="featured-heading">
         <span className="featured-eyebrow">
-          SELECCIÓN ESPECIAL
+          NUESTRA SELECCIÓN
         </span>
 
         <h2>
-          Nuestros <span>favoritos</span>
+          Productos <span>destacados</span>
         </h2>
 
         <p>
-          Una selección de productos que te van a enamorar.
+          Descubrí nuestros favoritos y encontrá tu próximo imprescindible.
         </p>
       </div>
 
@@ -31,6 +31,7 @@ function FeaturedProducts() {
                 src={product.image}
                 alt={product.name}
                 className="product-image"
+                loading="lazy"
               />
 
               <span className="product-badge">

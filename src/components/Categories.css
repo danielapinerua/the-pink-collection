@@ -99,27 +99,31 @@
 }
 
 /* Individual category colors */
-
-.category-beauty {
+.category-skincare {
   background: linear-gradient(145deg, #f8dce8, #eeb4ca);
 }
 
-.category-accessories {
+.category-haircare {
   background: linear-gradient(145deg, #fceff4, #f5d4e1);
 }
 
-.category-fragrances {
+.category-makeup {
   background: linear-gradient(145deg, #f2dce5, #e8b4c9);
 }
 
-.category-sleepwear {
+.category-parfum {
   background: linear-gradient(145deg, #fbe9ef, #edc0d3);
 }
 
-.category-brands {
+.category-jewelry-accessories {
+  background: linear-gradient(145deg, #fceff4, #eec5d7);
+}
+
+.category-bath-body {
   color: #fff;
   background: linear-gradient(145deg, #d65b91, #ad386e);
 }
+
 
 /* Responsive */
 
